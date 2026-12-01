@@ -20,6 +20,14 @@ Skitch へのオマージュとして作る、macOS ネイティブの画像注�
 
 選定の経緯は [ADR-0001](docs/adr/0001-swift-for-macos-native-app.md) を参照。
 
+## 設計判断（ADR）
+
+| ADR | 内容 | ステータス |
+|---|---|---|
+| [0001](docs/adr/0001-swift-for-macos-native-app.md) | Mac 専用アプリとして Swift（SwiftUI + AppKit）で作る | 採用 |
+| [0002](docs/adr/0002-mvp-feature-scope.md) | 最初の版（v0.1）の機能範囲 | 提案 |
+| [0003](docs/adr/0003-architecture.md) | アーキテクチャと実装方針 | 提案 |
+
 ## 開発
 
 Xcode が必要。Command Line Tools だけでは SwiftUI と Swift Testing のマクロが使えず、アプリ本体とテストがビルドできない。
